@@ -1,1 +1,7 @@
+<<<<<<< HEAD
 aaaaaaaaa
+=======
+tom
+panda
+lovers
+>>>>>>> fourth
